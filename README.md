@@ -1,6 +1,6 @@
 # percolation-design
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24112305.svg)](https://doi.org/10.5281/zenodo.24112305)
+
 
 **Monte Carlo percolation engine and cost-optimal design code for binary conductive filler blends.**
 
@@ -118,7 +118,7 @@ full derivation, the boundary-convention discussion and the known limitations.
 
 If you use this code, please cite the paper; see [`CITATION.cff`](CITATION.cff).
 
-The archived release is on Zenodo: [https://doi.org/10.5281/zenodo.24112305](https://doi.org/10.5281/zenodo.24112305) (DOI `10.5281/zenodo.24112305`).
+
 
 ## License
 
