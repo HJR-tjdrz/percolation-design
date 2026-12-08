@@ -9,11 +9,7 @@ description = "Monte Carlo percolation engine and cost-optimal design code for b
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [
-    { name = "Jirui Huang" },
-    { name = "Jiateng Feng" },
-    { name = "Sisi Luo" },
-]
+authors = [{ name = "Anonymous Authors" }]
 dependencies = [
     "numpy>=1.21",
     "scipy>=1.7",
